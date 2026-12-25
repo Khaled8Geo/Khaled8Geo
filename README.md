@@ -23,3 +23,8 @@ testing or agronomic assessment.
 ## Currently
 - Developing AGRI-EYE TRIO K (Android offline engine, Phase 14.8)
 - Interested in GIS / remote-sensing roles and study opportunities in Europe
+
+## Links
+- Portfolio: https://km-company.pages.dev/
+- AGRI-EYE TRIO K: https://agri-eye3k.pages.dev/
+- App guide: https://agri-eye3k.pages.dev/app-guide
