@@ -25,6 +25,6 @@ testing or agronomic assessment.
 - Interested in GIS / remote-sensing roles and study opportunities in Europe
 
 ## Links
-- Portfolio: https://km-company.pages.dev/
+- Portfolio: https://apamea-studio.pages.dev/
 - AGRI-EYE TRIO K: https://agri-eye3k.pages.dev/
 - App guide: https://agri-eye3k.pages.dev/app-guide
